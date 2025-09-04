@@ -41,7 +41,7 @@ Do you want to convert another temperature? (y/n): y
 
 Clone this repository or download the script:
 
-git clone https://github.com/your-username/temperature-converter.git
+git clone https://github.com/reyathbegam/temperature-converter.git
 cd temperature-converter
 
 
